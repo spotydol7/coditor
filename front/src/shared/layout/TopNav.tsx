@@ -49,12 +49,11 @@ export const TopNav: React.FC<TopNavProps> = ({
             className="group flex items-center gap-3"
             aria-label="Coditor home"
           >
-            <div
-              className="text-2xl font-bold bg-gradient-to-r from-primary-600 via-primary-400 to-secondary-300 bg-clip-text text-transparent transition-all duration-300 group-hover:scale-105"
-              style={{ textShadow: '0 0 1px rgba(87, 170, 242, 0.3)' }}
-            >
-              Coditor
-            </div>
+            <img
+              src="/Coditor.png"
+              alt="Coditor"
+              className="h-8 w-auto transition-all duration-300 group-hover:scale-105"
+            />
           </NavLink>
 
           {/* Navigation Links */}

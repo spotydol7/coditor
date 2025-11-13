@@ -143,7 +143,7 @@ export const LeftNavigation: React.FC<LeftNavigationProps> = ({
         {/* Service Logo */}
         <div className="mb-6">
           <div className="w-12 h-12 rounded-xl flex items-center justify-center shadow-lg overflow-hidden">
-            <img src="/Coditor_Mini.png" alt="Coditor" className="w-full h-full object-cover" />
+            <img src="/Coditor.png" alt="Coditor" className="w-full h-full object-cover" />
           </div>
         </div>
 
