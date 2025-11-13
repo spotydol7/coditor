@@ -1,6 +1,6 @@
 # API 통합 가이드
 
-SSArchive API와 프론트엔드를 연결하는 방법을 안내합니다.
+Coditor API와 프론트엔드를 연결하는 방법을 안내합니다.
 
 > ⚠️ **중요**: 2025-01-13 기준 GitHub OAuth 인증에 문제가 있습니다.
 > 백엔드에서 `/auth/exchange` 엔드포인트 구현이 필요합니다.
@@ -58,7 +58,7 @@ VITE_API_BASE_URL=https://dev.ssarchive.site/api
 
 | 변수명 | 설명 | 필수 | 예시 | 관리 위치 |
 |--------|------|-----|------|----------|
-| `VITE_API_BASE_URL` | SSArchive 백엔드 API 주소 | ✅ | `https://dev.ssarchive.site/api` | 프론트엔드 `.env` |
+| `VITE_API_BASE_URL` | Coditor 백엔드 API 주소 | ✅ | `https://dev.ssarchive.site/api` | 프론트엔드 `.env` |
 | `GITHUB_CLIENT_ID` | GitHub OAuth 클라이언트 ID (**백엔드에서만**) | ✅ | `Xxxxxxxxxxxxxxx` | 백엔드 환경변수 |
 | `GITHUB_CLIENT_SECRET` | GitHub OAuth 클라이언트 시크릿 (**백엔드에서만**) | ✅ | `xxxxxxxxxxxxxxx` | 백엔드 환경변수 |
 | `GITHUB_TOKEN` | GitHub API 토큰 (**백엔드에서만**) | ✅ | `ghp_...` | 백엔드 환경변수 |
@@ -292,7 +292,7 @@ GITHUB_REDIRECT_URI=https://dev.ssarchive.site/auth/callback
 1. GitHub 계정 → Settings → Developer settings → OAuth Apps
 2. "New OAuth App" 클릭
 3. 다음 정보 입력:
-   - **Application name**: SSArchive
+   - **Application name**: Coditor
    - **Homepage URL**: `https://dev.ssarchive.site`
    - **Authorization callback URL**: `https://dev.ssarchive.site/auth/callback`
    - **Scopes** (권한): `user:email`, `read:user`
