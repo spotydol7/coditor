@@ -1,7 +1,7 @@
 /**
  * API 기본 설정
  *
- * SSArchive API 서버 연결을 위한 설정값들을 정의합니다.
+ * Coditor API 서버 연결을 위한 설정값들을 정의합니다.
  */
 
 /**
@@ -18,9 +18,9 @@ export const API_TIMEOUT = 30000 // 30초
 /**
  * 토큰 저장소 키
  */
-export const TOKEN_STORAGE_KEY = 'ssarchive_access_token'
-export const REFRESH_TOKEN_STORAGE_KEY = 'ssarchive_refresh_token'
-export const USER_INFO_STORAGE_KEY = 'ssarchive_user_info'
+export const TOKEN_STORAGE_KEY = 'coditor_access_token'
+export const REFRESH_TOKEN_STORAGE_KEY = 'coditor_refresh_token'
+export const USER_INFO_STORAGE_KEY = 'coditor_user_info'
 
 /**
  * API 엔드포인트 경로

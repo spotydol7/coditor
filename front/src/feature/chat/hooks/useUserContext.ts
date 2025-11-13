@@ -274,20 +274,20 @@ function createMockProjectContext(): ProjectContext {
     active_projects: [
       {
         id: 'proj-001',
-        name: 'SSArchive',
+        name: 'Coditor',
         description: '개발자 성장 자동 기록 플랫폼',
         tech_stack: ['React', 'TypeScript', 'Spring Boot', 'PostgreSQL'],
         started_at: '2024-12-01',
         last_commit_at: '2025-01-10',
         status: 'active',
-        github_url: 'https://github.com/user/ssarchive',
+        github_url: 'https://github.com/user/coditor',
         key_features: ['GitHub 연동', 'TIL 자동화', 'AI 튜터'],
         challenges_faced: ['GitHub OAuth 구현', 'AI 프롬프트 최적화'],
       },
     ],
     repos_summary: [
       {
-        name: 'ssarchive',
+        name: 'coditor',
         language: 'TypeScript',
         stars: 5,
         forks: 1,
