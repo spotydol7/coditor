@@ -6,12 +6,14 @@ from app.routers import (
     similar_projects_router,
     chat_router,
     mcp_test_router,
+    user_analysis_router, 
     github_search_router,
 )
 from app.batch.scheduler import start_scheduler
 from app.services.mcp_client import init_mcp_client, shutdown_mcp_client
 from app.config.settings import GITHUB_TOKEN
 import logging
+import httpx
 
 logger = logging.getLogger(__name__)
 
@@ -23,6 +25,8 @@ async def lifespan(app: FastAPI):
     # Qdrant 클라이언트 설정
     client = get_qdrant_client()
     app.state.qdrant_client = client
+    # 앱 시작 시: AsyncClient 생성
+    app.state.http_client = httpx.AsyncClient()
 
     # MCP 클라이언트 초기화
     # if GITHUB_TOKEN:
@@ -47,6 +51,9 @@ async def lifespan(app: FastAPI):
     # scheduler.shutdown()
     # print("APScheduler 중지")
 
+    # 앱 종료 시: AsyncClient 닫기
+    await app.state.http_client.close()
+
     shutdown_mcp_client()
     print("MCP 클라이언트 종료")
 
@@ -66,6 +73,7 @@ app.include_router(tag_description_router.router)
 app.include_router(similar_projects_router.router)
 app.include_router(chat_router.router)
 app.include_router(mcp_test_router.router)
+app.include_router(user_analysis_router.router)
 app.include_router(github_search_router.router)
 
 
